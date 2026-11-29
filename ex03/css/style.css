@@ -1,0 +1,80 @@
+
+/* Thiết lập cơ bản */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Nền toàn trang chuyển sắc biển và căn giữa khối bài viết */
+body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+    font-family: "Times New Roman", Times, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Khung bài viết */
+.bai-viet {
+    background: rgba(255, 255, 255, 0.95);
+    max-width: 820px;
+    width: 100%;
+    border-radius: 10px;
+    padding: 28px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+/* Tiêu đề chính */
+.bai-viet h1 {
+    text-align: center;
+    color: #0b3d5c;
+    font-size: 26px;
+    margin-bottom: 18px;
+}
+
+/* Đoạn dẫn nhập (Sapo) */
+p.sapo {
+    background-color: #0b3d5c;
+    color: #FFFFFF;
+    font-style: italic;
+    padding: 14px 18px;
+    border-radius: 6px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Ảnh Vịnh Hạ Long chèn nổi bên phải */
+.anh-noi {
+    float: right;
+    width: 280px;
+    border-radius: 6px;
+    margin: 0 0 14px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Hai đoạn thân bài */
+p.than-bai {
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 16px;
+    color: #222222;
+    margin-bottom: 16px;
+}
+
+p.than-bai:last-child {
+    margin-bottom: 0;
+}
+
+/* Chữ cái đầu rơi (Drop Cap) theo phong cách báo chí */
+p.than-bai::first-letter {
+    color: #0b3d5c;
+    font-size: 3rem;
+    font-weight: bold;
+    float: left;
+    line-height: 0.85;
+    padding: 0.1rem 0.4rem 0 0;
+}
