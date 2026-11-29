@@ -1,0 +1,155 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cuộn mượt khi bấm liên kết neo */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222222;
+    padding: 20px 16px;
+}
+
+.khung-trang {
+    max-width: 960px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border: 1px solid #d0d7de;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Tiêu đề đầu trang */
+.tieu-de-trang {
+    padding: 18px 20px;
+    border-bottom: 1px solid #d0d7de;
+}
+
+.tieu-de-trang h1 {
+    color: #1668C1;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Bố cục 2 cột: Sidebar 210px + Nội dung 1fr */
+.bo-cuc-chinh {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    align-items: start;
+}
+
+/* Menu dọc bên trái */
+.menu-trai {
+    padding: 16px;
+    border-right: 1px solid #d0d7de;
+    height: 100%;
+    background-color: #fafbfc;
+}
+
+.menu-trai h2 {
+    font-size: 12px;
+    color: #666666;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.menu-trai ul {
+    list-style: none;
+}
+
+.menu-trai li {
+    margin-bottom: 8px;
+}
+
+.menu-trai a {
+    color: #1668C1;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu-trai a:hover {
+    text-decoration: underline;
+}
+
+/* Vùng nội dung chính bên phải */
+.noi-dung {
+    padding: 16px 20px;
+}
+
+.chuyen-muc {
+    margin-bottom: 24px;
+}
+
+/* Thanh tiêu đề chuyên mục nền xanh chữ trắng */
+.thanh-chuyen-muc {
+    background-color: #1668C1;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 7px 12px;
+    margin-bottom: 14px;
+}
+
+/* Lưới từng bài viết: chữ bên trái + ảnh 140px bên phải */
+.bai-viet {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 16px;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+    border-bottom: 1px dashed #e0e0e0;
+    align-items: start;
+}
+
+.bai-viet:last-of-type {
+    border-bottom: none;
+    margin-bottom: 6px;
+}
+
+.tom-tat h3 {
+    color: #1668C1;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.tom-tat p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #333333;
+}
+
+.bai-viet img {
+    width: 140px;
+    height: 95px;
+    object-fit: cover;
+    border: 1px solid #dddddd;
+    display: block;
+}
+
+.thong-bao-trong {
+    font-size: 13px;
+    color: #666666;
+    font-style: italic;
+    margin-bottom: 8px;
+}
+
+/* Liên kết Về đầu trang */
+.ve-dau-trang {
+    text-align: right;
+    font-size: 12px;
+}
+
+.ve-dau-trang a {
+    color: #1668C1;
+    text-decoration: none;
+}
+
+.ve-dau-trang a:hover {
+    text-decoration: underline;
+}
